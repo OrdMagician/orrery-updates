@@ -1,8 +1,8 @@
 {
-  "version": "0.19.3",
-  "notes": "- Duality now Tributes 1 monster, not 7, and its text is cleaned up.",
-  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.19.3/Orrery-v0.19.3-win64.zip",
-  "sha256": "49a0300d8197abe2592133aed6955c12b32b9f1875f209047266f25d751bf9b0",
+  "version": "0.19.4",
+  "notes": "- Fixes a crash when starting Orrery with an older save.",
+  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.19.4/Orrery-v0.19.4-win64.zip",
+  "sha256": "33da75d6909dd8f08079088491aeb23b870200d7fb56d21cb2f60dcae152ff18",
   "audio_pack_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.19.0/Orrery-audio-pack.zip",
   "audio_pack_sha256": "84229dcb59c81d9d041204db4cc5827d0fc406fc2f3e47afe1077ac8adbcddfc",
   "audio_pack_version": "10",

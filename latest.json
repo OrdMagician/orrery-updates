@@ -1,8 +1,8 @@
 {
-  "version": "0.19.4",
+  "version": "0.19.5",
   "notes": "- Fixes a crash when starting Orrery with an older save.",
-  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.19.4/Orrery-v0.19.4-win64.zip",
-  "sha256": "33da75d6909dd8f08079088491aeb23b870200d7fb56d21cb2f60dcae152ff18",
+  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.19.5/Orrery-v0.19.5-win64.zip",
+  "sha256": "bf81ce036aef2765f7c8895d82ab3f2e1d7b34da290881c5541a5877cee21b7c",
   "audio_pack_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.19.0/Orrery-audio-pack.zip",
   "audio_pack_sha256": "84229dcb59c81d9d041204db4cc5827d0fc406fc2f3e47afe1077ac8adbcddfc",
   "audio_pack_version": "10",

@@ -1,8 +1,8 @@
 {
   "version": "0.19.5",
-  "notes": "- Deck share codes now work when pasted in Discord. A code that Discord already broke is repaired when you import it, and codes wrapped in backticks or split across lines import too.\n- Anomaly Arcana Agent, Tiph is Level 3, like its card.\n- Verdilia, Rogue Professor is a Fusion Monster, not an Enfuse Monster.",
+  "notes": "- Fixes a crash when starting Orrery with an older save.",
   "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.19.5/Orrery-v0.19.5-win64.zip",
-  "sha256": "c2300b1faf2fa311fd70e1186332d670a1f01f9d2e61cdf69cc210c5463a3e3f",
+  "sha256": "bf81ce036aef2765f7c8895d82ab3f2e1d7b34da290881c5541a5877cee21b7c",
   "audio_pack_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.19.0/Orrery-audio-pack.zip",
   "audio_pack_sha256": "84229dcb59c81d9d041204db4cc5827d0fc406fc2f3e47afe1077ac8adbcddfc",
   "audio_pack_version": "10",

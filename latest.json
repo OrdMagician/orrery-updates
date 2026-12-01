@@ -1,11 +1,11 @@
 {
-  "version": "0.19.5",
-  "notes": "- Fixes a crash when starting Orrery with an older save.",
-  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.19.5/Orrery-v0.19.5-win64.zip",
-  "sha256": "bf81ce036aef2765f7c8895d82ab3f2e1d7b34da290881c5541a5877cee21b7c",
-  "audio_pack_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.19.0/Orrery-audio-pack.zip",
-  "audio_pack_sha256": "84229dcb59c81d9d041204db4cc5827d0fc406fc2f3e47afe1077ac8adbcddfc",
-  "audio_pack_version": "10",
+  "version": "0.19.6",
+  "notes": "The Christmas event is here, running all December.\n\n- Snow falls on the duel field during the event, and it piles up on the zones as the turns go by.\n- Face-down cards in packs show up as presents. On Christmas Day, every pack has at least one Super Rare or better.\n- New Gift Exchange tab in the Pack Shop: wrap a gift for a friend and send them the code. Each gift can only be opened once.\n- Three new deluxe themes: Santa Claws, Snowman Eater and Teardrop the Rikka Queen. Each comes with its own sleeve. While you wear one, you keep the Christmas music, icons and snow all year.\n- New Christmas dice and coin, plus Gingerbread and Ornament tokens.\n- New Christmas achievements.\n- New Christmas music for tense moments in a duel.\n- Deck share codes now survive being pasted into Discord. Older codes that Discord mangled will load again too.\n- A Skill whose deck condition isn't met can no longer be used. The Deck Builder now flags it in red.\n- Skills with more than one \"Once per Duel\" part now track each part on its own.\n- Card text fixes and balance changes.",
+  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.19.6/Orrery-v0.19.6-win64.zip",
+  "sha256": "2bb9f0dc5581db1581eb59c9780d5a9843a19e6881eaa40efe113e49ba7b783b",
+  "audio_pack_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.19.6/Orrery-audio-pack.zip",
+  "audio_pack_sha256": "cae629023b0c811740877d5a6e0dbdb9abcc18e5e013fc9b6ddd5d4e964e0609",
+  "audio_pack_version": "11",
   "art_packs": [
     {
       "version": "1",

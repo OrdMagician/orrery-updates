@@ -1,8 +1,8 @@
 {
-  "version": "0.19.8",
-  "notes": "Duels\n- You can leave a duel to use the Deck Builder or any other screen. When the duel needs you (your turn, a response, a trigger, a chain link to resolve), a note pops up with a button to go back. The Duel button reads \"Back to Duel\" while a duel is going and glows when it's waiting on you. If Orrery is in the background, its taskbar button flashes.\n- The chain panel and the duel's yes/no pop-ups have a \"–\" button that shrinks them to a small tab, so you can read the field. Click the tab to bring one back, or press H to hide or show them all. Y and N still answer a hidden pop-up.\n- When you Summon or Set a card from a menu, you now pick which zone it goes to. Right-click or Esc cancels. You can turn this off in the chain options (right-click the Resolve button).\n- Sending an opponent's card to the GY (or banishing it, returning it, and so on) now asks them, and the card goes to their GY instead of yours.\n- If the opponent never resolves their chain link, a \"Move On\" button appears after 15 seconds so the duel doesn't get stuck.\n\nCards\n- Hieda no Akyuu, Reincarnative Recorder now wins at 30 names instead of 40.",
-  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.19.8/Orrery-v0.19.8-win64.zip",
-  "sha256": "f6f4894e01c2c548ce015e5bafbf8095a61b3e9b041235894f6029737eaf10fa",
+  "version": "0.19.9",
+  "notes": "Deck building\n- New \"Interruption\" tag in Deck Lab for Extra Deck monsters that can stop your opponent on their turn with a Quick Effect. Auto-tag adds it for you.\n- Deck Doctor now counts your Extra Deck's interruptions and tells you if you have none.\n- Deck Doctor recognizes more starters: Field Spells that reveal cards from the Deck and add one, Level 5+ monsters that start from the hand, and cards that place a Spell/Trap from the Deck.\n- A starter that Summons itself without needing anything on your field no longer counts as using your Normal Summon.\n- More Quick Effects count as defense, like sending or returning your opponent's cards, flipping them face-down, or lowering their ATK.\n\nNew cards\n- Hieda no Akyuu, Fated to an End\n- Chronicles of the Child of Miare\n- Ferrying of the Child of Miare\n\nCard changes\n- Plasmatic Model Smart Owl reworked: it can Special Summon itself, and it searches a Level 4 Plasmatic Model when Summoned.\n- Alpha Burn Drake can Special Summon itself if you control no monsters, or only Dragons.\n- Blue-Tooth Teaser Burn Dragon and Red-Boot Launch Burn Dragon can Special Summon themselves while you control a Dragon Fusion Monster.",
+  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.19.9/Orrery-v0.19.9-win64.zip",
+  "sha256": "60e23713a39d5de4aec7c068b116b467364c43aad5cc6e2f53efc492c5bf98d8",
   "audio_pack_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.19.6/Orrery-audio-pack.zip",
   "audio_pack_sha256": "cae629023b0c811740877d5a6e0dbdb9abcc18e5e013fc9b6ddd5d4e964e0609",
   "audio_pack_version": "11",
@@ -86,6 +86,11 @@
       "version": "16",
       "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.19.0/Orrery-art-pack-v16.zip",
       "sha256": "97443fc836766878b9fa807bdd5454eab181cb7c46acba6b2a08aa55bb56f4d3"
+    },
+    {
+      "version": "17",
+      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.19.9/Orrery-art-pack-v17.zip",
+      "sha256": "0a6202a55ddb3952c875ca6a8ebdc85e2ccf8594e7054cee147ab3657929ba66"
     }
   ]
 }

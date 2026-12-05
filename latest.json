@@ -1,8 +1,8 @@
 {
-  "version": "0.21.1",
-  "notes": "Fixes\n- The music player in the bottom-left corner shows on every screen again, not just Home, so you can see what's playing and pause or change it from anywhere outside a duel.",
-  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.21.1/Orrery-v0.21.1-win64.zip",
-  "sha256": "fb43247b9f1e715952912de9e59f5ffd4d636a99314be77e7f1b927db56728a4",
+  "version": "0.21.2",
+  "notes": "Duels\n- The Redraw Hand (Mulligan) button is in every duel now, solo or online, in the Tools column.\n- Spells and Traps that resolve in a chain stay on the field until the whole chain has resolved, then go to the GY together, so cards that count the Spells/Traps on the field see them while the chain resolves.\n- Cards that list their effects with bullets (\"You can only use each of the following effects...\") now treat each bullet as its own effect, so using one effect face-up no longer pulls in the others.\n- A monster placed face-up in the Spell & Trap Zone now counts as a Continuous Spell for cards that count them.\n- An attacker with \"At the start of the Damage Step, if this card attacks: destroy the attack target\" now asks before damage is calculated.\n- Effects that return a card to the hand and then Special Summon another now do both steps.\n- Many effects are read more accurately, so the steps offered when they resolve match the card.\n- A Field Spell's weather and effects go away when it leaves the field, however it leaves.\n- The card choosing strip can be minimized with the \"–\" in its corner, so you can read the field before picking.\n\nFixes\n- The level up banner no longer shows every time you go back to Home.\n- Fixed some card types and wording.",
+  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.21.2/Orrery-v0.21.2-win64.zip",
+  "sha256": "a065ab700df605fe65a60345e6b2d3ef78f6cbdaa4de1fc0e5a17189bb761f2e",
   "audio_pack_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.21.0/Orrery-audio-pack.zip",
   "audio_pack_sha256": "1411fbaf3deb232b106dd26de2347c7a1fecd4c9403cee8d913da4658babd35c",
   "audio_pack_version": "12",

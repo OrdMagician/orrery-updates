@@ -1,8 +1,8 @@
 {
-  "version": "0.20.0",
-  "notes": "Chains\n- Chaining back and forth with your opponent now works properly: the chain resolves link by link, top to bottom, on both fields.\n- Your chance to respond can't be cut short anymore. Only your own timer can pass for you, and your opponent can't resolve the chain the moment they activate; if you never answer, they can resolve it themselves after 15 seconds.\n- If you pass at the same moment your opponent chains another card, their new link joins the same chain and you're asked again, instead of the two fields ending up with different chains.\n- Fixed the Resolve button not telling your opponent when you pressed it.\n- Your app no longer moves past your opponent's chain link on its own timer while they're still resolving it.\n\nResolving\n- Resolving your own chain link happens in one box: the step-by-step questions (\"Add 1 from the Deck?\") are now asked in the chain panel itself, with \"Do the rest at once\" and \"It was negated\" underneath. Y and N answer them too.\n- Pop-ups no longer pile up on top of each other: when a new question opens over an older one, the older one waits as a tab at the top of the field and comes back once you've answered.\n\nSounds\n- Revealing a card plays the reveal sound instead of the summon pop-up sound.\n- Activating a Spell or Trap that has a pop-up image no longer plays the summon pop-up sound.\n\nNote: both players need this update for chaining to work properly.",
-  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.20.0/Orrery-v0.20.0-win64.zip",
-  "sha256": "c9e6f5c735b6f73601f3ac5168b9698fdca107e830be2ca67bc752ae9a4e3cb6",
+  "version": "0.21.0",
+  "notes": "Deck Doctor\n- New Matchup tab: pick one of your decks or any archetype to face, and Deck Doctor lines up what each deck leans on against what the other can stop, shows each side's openings, and compares how often you open a Starter with how often they open an interruption.\n\nField Spells\n- Some Field Spells now bring their own weather and effects to the duel field: rolling fog for Misty Kingdom of Fog, falling ash for Song for the World's End, soft light for Holy Silence Decree, a circuit grid for Byte Launch Base, a concert for Paleo Idol Battlefield, arcane sparks for The Unification Of Anomaly Arcana, and more. Each player's stays on their own half of the field. You can turn it off in Settings > Visual.\n\nShop\n- Lucky copies: once in a while a card you pull or buy comes in one rarity higher than its own, and very rarely as a Ghost Rare.\n\nFixes\n- Favorited cards now stay favorited after you close Orrery.\n- Card pickers in Settings and the Sound Shop no longer show cards that aren't out yet.\n- Fixed a rolling issue with some dice cards.\n- Updating is safer: the updater waits for Orrery to close before swapping the new files in, and never reopens Orrery later on its own.\n\nArt\n- Art pack v18 with new and updated card art.",
+  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.21.0/Orrery-v0.21.0-win64.zip",
+  "sha256": "9eafe8b94aab715887d37b7025fa7b3b2bc2f8a7677d5bbbd5175a392d0b7462",
   "audio_pack_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.19.6/Orrery-audio-pack.zip",
   "audio_pack_sha256": "cae629023b0c811740877d5a6e0dbdb9abcc18e5e013fc9b6ddd5d4e964e0609",
   "audio_pack_version": "11",
@@ -91,6 +91,11 @@
       "version": "17",
       "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.19.9/Orrery-art-pack-v17.zip",
       "sha256": "0a6202a55ddb3952c875ca6a8ebdc85e2ccf8594e7054cee147ab3657929ba66"
+    },
+    {
+      "version": "18",
+      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.21.0/Orrery-art-pack-v18.zip",
+      "sha256": "af17499cc05450ccf497424ce2d8e9dbb8bcf990b14627f0fa980ef6c80ac21f"
     }
   ]
 }

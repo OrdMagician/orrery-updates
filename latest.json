@@ -1,106 +1,14 @@
 {
-  "version": "0.22.1",
-  "notes": "Fixes\n- Settings opens again (it crashed in 0.22.0).\n- Effects that place or Set a card from your Deck only offer the cards they mean, not every Spell/Trap.\n- A Field Spell placed face-up by an effect goes to the Field Zone.\n- Fixed a couple of card names in once per turn text.\n\nResolving effects\n- When an effect does several things, you pick which parts to do and in what order. Optional parts (\"you can also...\") can be ticked off, and \"either X or Y\" effects let you choose one. Turn on \"Do the parts of my effects automatically\" (right-click the Resolve button) if you'd rather it just happen.\n- Many more effects now do their part for you: placing a card face-up in the Spell & Trap Zone or a Pendulum Zone, Special Summoning a Monster Card from the Spell & Trap Zone or Pendulum Zone, ATK/DEF and Level changes, Tokens, banishing from the top of the Deck, negating an attack, ending the Battle Phase, and more.\n- Effects that ask for an amount (\"damage equal to its ATK\") ask you how much.\n\nChains\n- The response pop-up says which card your opponent activated and what it does.\n- Cards are only offered when they can really be activated: conditions, phases, and Traps or Quick-Play Spells Set this turn are checked.\n- Set Traps flip face-up when you activate them in response, at the right Spell Speed.\n- Replay the last chain (right-click the Resolve button) steps back through a chain link by link: who activated what, whether it was negated and what it did.\n- Rules and replacement effects (\"If this card would be destroyed, you can... instead\") are no longer offered as activations. When your card would be destroyed, Orrery asks if you want to use one. There's a toggle to use them by hand too.\n\nCard editor\n- A new panel shows how the duel reads the card as you type: each effect's condition, whether it's once per turn or a Quick Effect, and what the duel will do for you.\n- It also points out wording the duel may misread, like a cost ending in a colon, a condition stuck in the requirements, or a quoted card name that doesn't match any card.\n- The Art Fix Queue can export a printable checklist.\n\nVisuals and settings\n- Settings > Visual has a Duel effect speed (Fast to Cinematic) and a Reduce bright flashes option.\n- New attack hits, comet-style attack trails, a soft rise of light on Normal Summons and shinier Trap jaws.\n- Summon light beams fade out smoothly, and the Maximum and Pendulum effects no longer get cut off.\n\nPerformance\n- Duels redraw much less while nothing is happening, so they should feel smoother on slower PCs.\n- Faster card loading after card text changes.\n\nCard updates\n- Lock-ON, Beast Gear, Mythosphere and Colony have been reworked: clearer text, buffs and some rarity changes.\n- Card text across the database has been cleaned up so effects read the way the duel expects.\n- Fixed many card types, typos and garbled text.",
-  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.22.1/Orrery-v0.22.1-win64.zip",
-  "sha256": "bebe3fb84de5d18801426324fc1daf5212c1f7acc914f8596b86c6c1b14337ce",
+  "version": "0.22.2",
+  "notes": "Replays\n- Opening Replays from the sidebar shows your saved replays again.\n- Duels now save their replay every turn and when you close Orrery, so leaving a duel any way keeps it.\n- A damaged replay file no longer hides the rest of the list.\n\nEffects that resolve by themselves\n- Discarding as part of an effect (\"then discard 1 card\").\n- \"Take 1 card from your Deck; Special Summon it if it's a monster, otherwise place it face-up.\"\n- Changing cards face-down, and \"apply 1 or both of these effects\".\n- Pair Bear Scare!!: your opponent is asked whether to reveal theirs, and the card goes to their hand afterward.\n\nCards\n- Pair Bear Scare!! now needs your opponent to control more monsters than you.\n- Horrolia's Research has its real text (it had Hoots of the Coven's by mistake).\n- World Ending Stone of Legend lost its hyphen, so \"World End\" cards find it.\n- Text fixes: Horrolia's Hoots of the Coven, The Crépuscule, Dusk, Vessel of the Crépuscule.\n- New: Agnus Dia the Sheep Sorcery and Card Trooper (two arts).\n- New alt arts: Sparks and Magical Stone Excavation.\n\nOther\n- Updates check every file after unpacking, so an interrupted update can't leave a broken install.\n- Art pack v20.",
+  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.22.2/Orrery-v0.22.2-win64.zip",
+  "sha256": "9fabf685b1edd52605b5a0f374604db78b386c3c9da9429b288d9dc1fdc15f9a",
   "audio_pack_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.21.0/Orrery-audio-pack.zip",
   "audio_pack_sha256": "1411fbaf3deb232b106dd26de2347c7a1fecd4c9403cee8d913da4658babd35c",
   "audio_pack_version": "12",
-  "art_packs": [
-    {
-      "version": "1",
-      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.2.0/Orrery-art-pack-v1.zip",
-      "sha256": "11625c197fddf778db6c466f78a05afa039cac103d07b862999ab55316e1e9a9"
-    },
-    {
-      "version": "2",
-      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.6.4/Orrery-art-pack-v2.zip",
-      "sha256": "0614b4281b907b72371710855b742081df6e562a2c78ca450feb66b18201cab9"
-    },
-    {
-      "version": "3",
-      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.6.4/Orrery-art-pack-v3.zip",
-      "sha256": "9e68b13e91247b53fda12bd4dafe1fd3b46856a15ab58f2fbcef88310e63f7f0"
-    },
-    {
-      "version": "4",
-      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.6.5/Orrery-art-pack-v4.zip",
-      "sha256": "7c47df47ef7d3c58d004dc99dd9af45548698e6120c015a9ccd9b89e368d7817"
-    },
-    {
-      "version": "5",
-      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.6.5/Orrery-art-pack-v5.zip",
-      "sha256": "dcbcbd715e75dbeefbd212d1d922327ab29be023a2889199e5a13c70a3f7a95a"
-    },
-    {
-      "version": "6",
-      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.6.7/Orrery-art-pack-v6.zip",
-      "sha256": "323dbdc4c63d931d197d29b27bffa7d82450e13f615ec2d8f0640d443f43b6ab"
-    },
-    {
-      "version": "7",
-      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.9.3/Orrery-art-pack-v7.zip",
-      "sha256": "bc00da7ec372646ad176fa8edf81f407ae9a473b01416ad41b66564344c61beb"
-    },
-    {
-      "version": "8",
-      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.12.0/Orrery-art-pack-v8.zip",
-      "sha256": "e01b6444a89a789737476bd28e34d482c963ba56cd295462614f00f2bcff94db"
-    },
-    {
-      "version": "9",
-      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.12.0/Orrery-art-pack-v9.zip",
-      "sha256": "394d260630439eafd2ca0338d3e78d9e0b93da46f074faeb7b6e63b2a084377e"
-    },
-    {
-      "version": "10",
-      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.12.3/Orrery-art-pack-v10.zip",
-      "sha256": "1d7afc3bf08f12b30182cc47a1871845f5fc037720cdff8ab3b2d9e66f311ea5"
-    },
-    {
-      "version": "11",
-      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.16.0/Orrery-art-pack-v11.zip",
-      "sha256": "140af6f5ab97b651aa49256567330a3e78352029e2f1073216e79f74b755fba9"
-    },
-    {
-      "version": "12",
-      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.17.0/Orrery-art-pack-v12.zip",
-      "sha256": "d7255dce1b9e47058ff18739a5785e31a02a5b8b56663548516dce2e0b321d7c"
-    },
-    {
-      "version": "13",
-      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.17.4/Orrery-art-pack-v13.zip",
-      "sha256": "c7ceacb338ce373feaefc696556fbb587f3d52f0069d0a12de0e1a1afcece70f"
-    },
-    {
-      "version": "14",
-      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.18.0/Orrery-art-pack-v14.zip",
-      "sha256": "1f899875db321fe88d93d4868a4f3ab31fa226ed141c26696a38558e5ef6b0d9"
-    },
-    {
-      "version": "15",
-      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.19.0/Orrery-art-pack-v15.zip",
-      "sha256": "5279f4a9ff74dad143c3fae87294ec12456ae0bacabbc8189cde8e17032fead2"
-    },
-    {
-      "version": "16",
-      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.19.0/Orrery-art-pack-v16.zip",
-      "sha256": "97443fc836766878b9fa807bdd5454eab181cb7c46acba6b2a08aa55bb56f4d3"
-    },
-    {
-      "version": "17",
-      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.19.9/Orrery-art-pack-v17.zip",
-      "sha256": "0a6202a55ddb3952c875ca6a8ebdc85e2ccf8594e7054cee147ab3657929ba66"
-    },
-    {
-      "version": "18",
-      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.21.0/Orrery-art-pack-v18.zip",
-      "sha256": "af17499cc05450ccf497424ce2d8e9dbb8bcf990b14627f0fa980ef6c80ac21f"
-    },
-    {
-      "version": "19",
-      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.22.0/Orrery-art-pack-v19.zip",
-      "sha256": "c64b0143bb2293d3167e58bf0a4df3c189a452ef0e5fdfa0488af3e760d403e6"
-    }
-  ]
+  "art_packs": {
+    "version": "20",
+    "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.22.2/Orrery-art-pack-v20.zip",
+    "sha256": "82366d68efc7cdc0699fa2f428ba3ff4381429ef8951b615a8850f21ae7ea638"
+  }
 }

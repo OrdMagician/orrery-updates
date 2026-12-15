@@ -6,9 +6,106 @@
   "audio_pack_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.21.0/Orrery-audio-pack.zip",
   "audio_pack_sha256": "1411fbaf3deb232b106dd26de2347c7a1fecd4c9403cee8d913da4658babd35c",
   "audio_pack_version": "12",
-  "art_packs": {
-    "version": "20",
-    "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.22.2/Orrery-art-pack-v20.zip",
-    "sha256": "82366d68efc7cdc0699fa2f428ba3ff4381429ef8951b615a8850f21ae7ea638"
-  }
+  "art_packs": [
+    {
+      "version": "1",
+      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.2.0/Orrery-art-pack-v1.zip",
+      "sha256": "11625c197fddf778db6c466f78a05afa039cac103d07b862999ab55316e1e9a9"
+    },
+    {
+      "version": "2",
+      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.6.4/Orrery-art-pack-v2.zip",
+      "sha256": "0614b4281b907b72371710855b742081df6e562a2c78ca450feb66b18201cab9"
+    },
+    {
+      "version": "3",
+      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.6.4/Orrery-art-pack-v3.zip",
+      "sha256": "9e68b13e91247b53fda12bd4dafe1fd3b46856a15ab58f2fbcef88310e63f7f0"
+    },
+    {
+      "version": "4",
+      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.6.5/Orrery-art-pack-v4.zip",
+      "sha256": "7c47df47ef7d3c58d004dc99dd9af45548698e6120c015a9ccd9b89e368d7817"
+    },
+    {
+      "version": "5",
+      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.6.5/Orrery-art-pack-v5.zip",
+      "sha256": "dcbcbd715e75dbeefbd212d1d922327ab29be023a2889199e5a13c70a3f7a95a"
+    },
+    {
+      "version": "6",
+      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.6.7/Orrery-art-pack-v6.zip",
+      "sha256": "323dbdc4c63d931d197d29b27bffa7d82450e13f615ec2d8f0640d443f43b6ab"
+    },
+    {
+      "version": "7",
+      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.9.3/Orrery-art-pack-v7.zip",
+      "sha256": "bc00da7ec372646ad176fa8edf81f407ae9a473b01416ad41b66564344c61beb"
+    },
+    {
+      "version": "8",
+      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.12.0/Orrery-art-pack-v8.zip",
+      "sha256": "e01b6444a89a789737476bd28e34d482c963ba56cd295462614f00f2bcff94db"
+    },
+    {
+      "version": "9",
+      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.12.0/Orrery-art-pack-v9.zip",
+      "sha256": "394d260630439eafd2ca0338d3e78d9e0b93da46f074faeb7b6e63b2a084377e"
+    },
+    {
+      "version": "10",
+      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.12.3/Orrery-art-pack-v10.zip",
+      "sha256": "1d7afc3bf08f12b30182cc47a1871845f5fc037720cdff8ab3b2d9e66f311ea5"
+    },
+    {
+      "version": "11",
+      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.16.0/Orrery-art-pack-v11.zip",
+      "sha256": "140af6f5ab97b651aa49256567330a3e78352029e2f1073216e79f74b755fba9"
+    },
+    {
+      "version": "12",
+      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.17.0/Orrery-art-pack-v12.zip",
+      "sha256": "d7255dce1b9e47058ff18739a5785e31a02a5b8b56663548516dce2e0b321d7c"
+    },
+    {
+      "version": "13",
+      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.17.4/Orrery-art-pack-v13.zip",
+      "sha256": "c7ceacb338ce373feaefc696556fbb587f3d52f0069d0a12de0e1a1afcece70f"
+    },
+    {
+      "version": "14",
+      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.18.0/Orrery-art-pack-v14.zip",
+      "sha256": "1f899875db321fe88d93d4868a4f3ab31fa226ed141c26696a38558e5ef6b0d9"
+    },
+    {
+      "version": "15",
+      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.19.0/Orrery-art-pack-v15.zip",
+      "sha256": "5279f4a9ff74dad143c3fae87294ec12456ae0bacabbc8189cde8e17032fead2"
+    },
+    {
+      "version": "16",
+      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.19.0/Orrery-art-pack-v16.zip",
+      "sha256": "97443fc836766878b9fa807bdd5454eab181cb7c46acba6b2a08aa55bb56f4d3"
+    },
+    {
+      "version": "17",
+      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.19.9/Orrery-art-pack-v17.zip",
+      "sha256": "0a6202a55ddb3952c875ca6a8ebdc85e2ccf8594e7054cee147ab3657929ba66"
+    },
+    {
+      "version": "18",
+      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.21.0/Orrery-art-pack-v18.zip",
+      "sha256": "af17499cc05450ccf497424ce2d8e9dbb8bcf990b14627f0fa980ef6c80ac21f"
+    },
+    {
+      "version": "19",
+      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.22.0/Orrery-art-pack-v19.zip",
+      "sha256": "c64b0143bb2293d3167e58bf0a4df3c189a452ef0e5fdfa0488af3e760d403e6"
+    },
+    {
+      "version": "20",
+      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.22.2/Orrery-art-pack-v20.zip",
+      "sha256": "82366d68efc7cdc0699fa2f428ba3ff4381429ef8951b615a8850f21ae7ea638"
+    }
+  ]
 }

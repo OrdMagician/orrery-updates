@@ -1,11 +1,11 @@
 {
-  "version": "0.22.3",
-  "notes": "Flame Swordsman rework\n- The custom Flame Swordsman cards are reworked to be fairer and to team up with Red-Eyes and Meteor through Equip Cards: Masaki the Legendary Ferocious Swordsman, Ferocious Zanki, Ferocious Flame Manipulator, Ferocious Fireyarou, Armor of Ferocious Flames, Salamandra of Ferocious Flames, Gilford, the Ferocious Flame Swordsman, Red-Eyes Burning Dragon, Ferocious Soul of the Flame Swordsman, Blue Flame Champion, Fighting Harpie Lady and Flame Manipulating Fusion.\n- Ultimate Flame Swordsman has its full text back (it was missing what it targets).\n\nCard searches\n- Searches that add to your hand no longer offer Extra Deck monsters, Pre-Errata copies, or the card itself.\n- Effects that target \"in your GY or banishment\" now look in both places.\n\nRarities\n- The alt arts of Card Trooper, Sparks and Magical Stone Excavation are now Over Rush Rare.\n\nOther\n- Art pack v21.",
-  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.22.3/Orrery-v0.22.3-win64.zip",
-  "sha256": "7067ad244daba8af42d36d435ebd3e4d7f6cacb5a92aeb1b629cca5e55cb308c",
-  "audio_pack_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.21.0/Orrery-audio-pack.zip",
-  "audio_pack_sha256": "1411fbaf3deb232b106dd26de2347c7a1fecd4c9403cee8d913da4658babd35c",
-  "audio_pack_version": "12",
+  "version": "0.22.4",
+  "notes": "Saved backgrounds and new music\n- Home backgrounds you set are now kept in Orrery's data folder, so they survive updates. Settings has a new Saved Backgrounds list for switching back to a set you used before.\n- A Shuffle option for Home backgrounds, next to \"Cycle every\".\n- Animated .webp files work as Home backgrounds, like .gifs.\n- The Effects Gallery has a new Battle tab.\n- The audio pack is updated (v13) with new music; Orrery offers it after this update.",
+  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.22.4/Orrery-v0.22.4-win64.zip",
+  "sha256": "24ae3d1f43fa9503c4393e90bd8f628d874dc5c4e2bfb7d5adba96575f0aab0e",
+  "audio_pack_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.22.4/Orrery-audio-pack.zip",
+  "audio_pack_sha256": "f99a9e29715a8513183b243c2a80fbb99e4c3e96e7e8e36a85b6b2e7db9eb5ed",
+  "audio_pack_version": "13",
   "art_packs": [
     {
       "version": "1",

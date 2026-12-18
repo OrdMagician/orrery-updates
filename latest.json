@@ -1,8 +1,8 @@
 {
-  "version": "0.22.4",
-  "notes": "Saved backgrounds and new music\n- Home backgrounds you set are now kept in Orrery's data folder, so they survive updates. Settings has a new Saved Backgrounds list for switching back to a set you used before.\n- A Shuffle option for Home backgrounds, next to \"Cycle every\".\n- Animated .webp files work as Home backgrounds, like .gifs.\n- The Effects Gallery has a new Battle tab.\n- The audio pack is updated (v13) with new music; Orrery offers it after this update.",
-  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.22.4/Orrery-v0.22.4-win64.zip",
-  "sha256": "24ae3d1f43fa9503c4393e90bd8f628d874dc5c4e2bfb7d5adba96575f0aab0e",
+  "version": "0.22.5",
+  "notes": "Constellation Rare animation and fixes\n- Constellation Rare monsters have their own summon animation: the field dims to a night sky, stars light up along the monster's outline and join into its constellation, and it forms out of the stars. The color follows the monster's Attribute.\n- Sandbox decks ignore the banlist, in the Deck Builder and in duels.\n- Negated cards no longer show a doubled, misaligned overlay when the field is resized.\n- Red-Boot Boost Dragon's alt art is now an Over Rush Rare.\n- A new alt art for Red Reboot Enhanced Boost Dragon.\n- Art pack v22 with the new art; Orrery offers it after this update.",
+  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.22.5/Orrery-v0.22.5-win64.zip",
+  "sha256": "284bf96a4a2c6a4b1cc2341e20a8fd639adb4b769c4d11f0c0a1ee86426ba5d4",
   "audio_pack_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.22.4/Orrery-audio-pack.zip",
   "audio_pack_sha256": "f99a9e29715a8513183b243c2a80fbb99e4c3e96e7e8e36a85b6b2e7db9eb5ed",
   "audio_pack_version": "13",
@@ -111,6 +111,11 @@
       "version": "21",
       "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.22.3/Orrery-art-pack-v21.zip",
       "sha256": "5aec973dbfd33e343aab3fd896c16e62b513d0d54cef0bddd90057b1ef66cced"
+    },
+    {
+      "version": "22",
+      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.22.5/Orrery-art-pack-v22.zip",
+      "sha256": "bb6496fbfc1af74129d6ca8bf9903c9be72d70273a73a5e30e0f98409abce5af"
     }
   ]
 }

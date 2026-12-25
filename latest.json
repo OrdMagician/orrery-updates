@@ -1,8 +1,8 @@
 {
-  "version": "0.23.2",
-  "notes": "About 60 more cards had scan errors in their text fixed. Effects that add or Set a card you can activate this turn now resolve properly, and more Set wordings are read.",
-  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.23.2/Orrery-v0.23.2-win64.zip",
-  "sha256": "e3197e7d29239416e72ca641b4c5faf3fe19ec5734894d84e9db67961170de35",
+  "version": "0.23.3",
+  "notes": "Reminders from effects that finish later now have a button for each step, and cards banished until the End Phase come back in one click.",
+  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.23.3/Orrery-v0.23.3-win64.zip",
+  "sha256": "d8b12bf7b4ab5ad035fd8ea69b3501c1a1ed43685084ac3d4af21846087db785",
   "audio_pack_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.22.4/Orrery-audio-pack.zip",
   "audio_pack_sha256": "f99a9e29715a8513183b243c2a80fbb99e4c3e96e7e8e36a85b6b2e7db9eb5ed",
   "audio_pack_version": "13",

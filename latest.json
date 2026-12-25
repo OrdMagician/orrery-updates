@@ -1,8 +1,8 @@
 {
-  "version": "0.23.3",
-  "notes": "Reminders from effects that finish later now have a button for each step, and cards banished until the End Phase come back in one click.",
-  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.23.3/Orrery-v0.23.3-win64.zip",
-  "sha256": "d8b12bf7b4ab5ad035fd8ea69b3501c1a1ed43685084ac3d4af21846087db785",
+  "version": "0.23.4",
+  "notes": "More card effects resolve correctly, Lock-ON and Beast Gear fixes and buffs, and about 100 scan-damaged cards repaired.",
+  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.23.4/Orrery-v0.23.4-win64.zip",
+  "sha256": "e719300625f8d81c3d341661835b19112a2f939877a779d11dafb7818857dcbf",
   "audio_pack_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.22.4/Orrery-audio-pack.zip",
   "audio_pack_sha256": "f99a9e29715a8513183b243c2a80fbb99e4c3e96e7e8e36a85b6b2e7db9eb5ed",
   "audio_pack_version": "13",

@@ -1,8 +1,8 @@
 {
-  "version": "0.23.0",
-  "notes": "Effects can now act on your opponent's Deck, hand, GY and field, with an Undo button. Many more card wordings resolve on their own, cards that can respond glow during chains and in hand, substitute materials like Fusion Parasite count, shuffling into the Deck really shuffles, and the duel log clears between duels. Agnus Dia the Sheep Sorcery is now Ultra Rare.",
-  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.23.0/Orrery-v0.23.0-win64.zip",
-  "sha256": "0fded8ae9cf5ac2342c2cdaee6e22f1fe1d0ebdcd237476794318b04ae5a5234",
+  "version": "0.23.1",
+  "notes": "Around 200 more card effects resolve on their own, including stat and Level changes. About 150 cards had scan errors in their text fixed. Fusion Reserve is now a Continuous Trap. Copies you owned before a card's rarity went up still sell at the old price.",
+  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.23.1/Orrery-v0.23.1-win64.zip",
+  "sha256": "fbf994271135978f338c18317712a87800472ddf000afb5de818ffacff41dfcb",
   "audio_pack_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.22.4/Orrery-audio-pack.zip",
   "audio_pack_sha256": "f99a9e29715a8513183b243c2a80fbb99e4c3e96e7e8e36a85b6b2e7db9eb5ed",
   "audio_pack_version": "13",

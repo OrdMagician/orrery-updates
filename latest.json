@@ -1,8 +1,8 @@
 {
-  "version": "0.22.5",
-  "notes": "Constellation Rare animation and fixes\n- Constellation Rare monsters have their own summon animation: the field dims to a night sky, stars light up along the monster's outline and join into its constellation, and it forms out of the stars. The color follows the monster's Attribute.\n- Sandbox decks ignore the banlist, in the Deck Builder and in duels.\n- Negated cards no longer show a doubled, misaligned overlay when the field is resized.\n- Red-Boot Boost Dragon's alt art is now an Over Rush Rare.\n- A new alt art for Red Reboot Enhanced Boost Dragon.\n- Art pack v22 with the new art; Orrery offers it after this update.",
-  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.22.5/Orrery-v0.22.5-win64.zip",
-  "sha256": "284bf96a4a2c6a4b1cc2341e20a8fd639adb4b769c4d11f0c0a1ee86426ba5d4",
+  "version": "0.23.0",
+  "notes": "Effects can now act on your opponent's Deck, hand, GY and field, with an Undo button. Many more card wordings resolve on their own, cards that can respond glow during chains and in hand, substitute materials like Fusion Parasite count, shuffling into the Deck really shuffles, and the duel log clears between duels. Agnus Dia the Sheep Sorcery is now Ultra Rare.",
+  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.23.0/Orrery-v0.23.0-win64.zip",
+  "sha256": "0fded8ae9cf5ac2342c2cdaee6e22f1fe1d0ebdcd237476794318b04ae5a5234",
   "audio_pack_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.22.4/Orrery-audio-pack.zip",
   "audio_pack_sha256": "f99a9e29715a8513183b243c2a80fbb99e4c3e96e7e8e36a85b6b2e7db9eb5ed",
   "audio_pack_version": "13",

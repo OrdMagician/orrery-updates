@@ -1,8 +1,8 @@
 {
-  "version": "0.24.0",
-  "notes": "Cards now show their current text, stats and names right on the card; Rarity Shifter specials for Gold Century, Ghost Rare and Over Rush Rare; Save Image on the card page; new Tidal Memory and Dragon Slayer Magic art; duel fixes.",
-  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.24.0/Orrery-v0.24.0-win64.zip",
-  "sha256": "e87572c3ec5b34dddf7cad926dc08a3d7b90f33574b155c04af5f3a86270d2cb",
+  "version": "0.24.1",
+  "notes": "Duel pop-ups no longer freeze the field: hover cards to read them while you choose, and drag pop-ups and the resolving panel out of the way. Card text and effect fixes.",
+  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.24.1/Orrery-v0.24.1-win64.zip",
+  "sha256": "cb96f05c5100359bc987ee060006501680de0db90b36c24adf185a7f534112ed",
   "audio_pack_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.22.4/Orrery-audio-pack.zip",
   "audio_pack_sha256": "f99a9e29715a8513183b243c2a80fbb99e4c3e96e7e8e36a85b6b2e7db9eb5ed",
   "audio_pack_version": "13",

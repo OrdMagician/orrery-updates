@@ -1,8 +1,8 @@
 {
-  "version": "0.23.6",
-  "notes": "Deck Doctor's Matchup tab suggests cards that would help against your opponent's deck; Emergence spelling fixed on 23 cards.",
-  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.23.6/Orrery-v0.23.6-win64.zip",
-  "sha256": "89d306b93e106224fab5e69f68b31e6a48f413da4bd3bf0010c2cc49d5db299b",
+  "version": "0.24.0",
+  "notes": "Cards now show their current text, stats and names right on the card; Rarity Shifter specials for Gold Century, Ghost Rare and Over Rush Rare; Save Image on the card page; new Tidal Memory and Dragon Slayer Magic art; duel fixes.",
+  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.24.0/Orrery-v0.24.0-win64.zip",
+  "sha256": "e87572c3ec5b34dddf7cad926dc08a3d7b90f33574b155c04af5f3a86270d2cb",
   "audio_pack_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.22.4/Orrery-audio-pack.zip",
   "audio_pack_sha256": "f99a9e29715a8513183b243c2a80fbb99e4c3e96e7e8e36a85b6b2e7db9eb5ed",
   "audio_pack_version": "13",
@@ -116,6 +116,11 @@
       "version": "22",
       "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.22.5/Orrery-art-pack-v22.zip",
       "sha256": "bb6496fbfc1af74129d6ca8bf9903c9be72d70273a73a5e30e0f98409abce5af"
+    },
+    {
+      "version": "23",
+      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.24.0/Orrery-art-pack-v23.zip",
+      "sha256": "81942bbef59db691dc5b63c1bd695d6e431a128fda2ae244acfdee9907bf55c8"
     }
   ]
 }

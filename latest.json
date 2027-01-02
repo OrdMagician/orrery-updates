@@ -1,11 +1,11 @@
 {
-  "version": "0.24.1",
-  "notes": "Duel pop-ups no longer freeze the field: hover cards to read them while you choose, and drag pop-ups and the resolving panel out of the way. Card text and effect fixes.",
-  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.24.1/Orrery-v0.24.1-win64.zip",
-  "sha256": "cb96f05c5100359bc987ee060006501680de0db90b36c24adf185a7f534112ed",
-  "audio_pack_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.22.4/Orrery-audio-pack.zip",
-  "audio_pack_sha256": "f99a9e29715a8513183b243c2a80fbb99e4c3e96e7e8e36a85b6b2e7db9eb5ed",
-  "audio_pack_version": "13",
+  "version": "0.25.0",
+  "notes": "Faster startup and snappier Deluxe themes. New My Decks tiles, deck page and Try this Deck setup. Deck Builder rework: drag to place, List view, search filters, card info and a Main Deck meter. New attack animation, glowing attack targets, attack directly by clicking your opponent, a bigger field and new card effects. New duel music: get it from Settings > Download / Update Audio.",
+  "download_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.25.0/Orrery-v0.25.0-win64.zip",
+  "sha256": "ea26ac39640a174f82df5173181a4f165965eeffdd904378868f559582b5a839",
+  "audio_pack_url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.25.0/Orrery-audio-pack.zip",
+  "audio_pack_sha256": "5b66cc6c3227f0c6bd3395a70776035271880fcf535143867f071781b9a442c4",
+  "audio_pack_version": "14",
   "art_packs": [
     {
       "version": "1",
@@ -121,6 +121,11 @@
       "version": "23",
       "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.24.0/Orrery-art-pack-v23.zip",
       "sha256": "81942bbef59db691dc5b63c1bd695d6e431a128fda2ae244acfdee9907bf55c8"
+    },
+    {
+      "version": "24",
+      "url": "https://github.com/OrdMagician/orrery-updates/releases/download/Orrery_0.25.0/Orrery-art-pack-v24.zip",
+      "sha256": "3106108e34541cd6c0d70528e5caca59557e479c699f07782a4cc7e6ba80f7a5"
     }
   ]
 }
